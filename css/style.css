@@ -1,0 +1,36 @@
+.small{
+    font-size: 0.5rem;
+}
+.aqua{
+    color: aqua;
+}
+.center{
+    text-align: center;
+}
+.line{
+    text-decoration: overline orange;
+}
+.right{
+    text-align: right;
+}
+.big{
+    font-size: 2rem;
+}
+.blue{
+    color: darkblue;
+}
+body{
+    background: url(..//img/) repeat-y;
+}
+.brd{
+    border-left: 5px orange dotted;
+    border-right: 10px dashed aqua;
+    border-top: darkgreen 15px inset;
+    border-bottom: fuchsia solid 10px;
+}
+.greek{
+    list-style-type: lower-greek;
+}
+.disc{
+    list-style-type: disc;
+}
